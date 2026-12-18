@@ -113,9 +113,7 @@
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=saisiddartha21&theme=default&hide_border=true" alt="streak" />
 
-<br/>
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=saisiddartha21&theme=github-light&hide_border=true&area=true" alt="activity" />
 
 </div>
 
