@@ -1,100 +1,130 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1F3A,100:123B6D&height=180&section=header&text=MARRIPELLI%20SAI%20SIDDARTHA&fontSize=36&fontColor=FFFFFF&fontAlignY=42&desc=Data%20Science%20%7C%20Artificial%20Intelligence%20%7C%20Machine%20Learning&descAlignY=65&descSize=18" />
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/marripelli-sai-siddartha"><img src="https://img.shields.io/badge/LinkedIn-marripelli--sai--siddartha-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:marripellisaisiddartha34@gmail.com"><img src="https://img.shields.io/badge/Email-marripellisaisiddartha34%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Location-Warangal%2C%20Telangana-333333?style=flat-square&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Open%20To-Hyderabad%20Internships-1F7A3A?style=flat-square" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,55:123B6D,100:0E7490&height=200&section=header&text=Marripelli%20Sai%20Siddartha&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Data%20Science%20%7C%20AI%2FML%20%7C%20Python%20Developer&descAlignY=62&descSize=18" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=0E7490&center=true&vCenter=true&width=650&lines=B.Tech+CSE+%2727+%7C+Warangal;Machine+Learning+%7C+Data+Analysis;Building+SERA+AI+Assistant;Open+to+Hyderabad+Internships" alt="intro" />
+
+<br/>
+
+<a href="https://linkedin.com/in/marripelli-sai-siddartha"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:marripellisaisiddartha34@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://instagram.com/saisiddartha__xv"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=saisiddartha21&label=Profile+Views&color=0E7490&style=for-the-badge" alt="views" />
+
+</div>
 
 ---
 
-## Professional Summary
+## 👋 About Me
 
-B.Tech Computer Science student (2024–2027) specialising in **Data Science and Machine Learning**, with hands-on experience in Python-based data analysis, predictive modelling, and web application development using Flask. Completed a Data Science internship at Code Tantra and built projects in machine learning and AI-assisted applications. Seeking internship opportunities in **Data Science, AI/ML, Data Analytics, and Python Development** in Hyderabad.
+> B.Tech CSE student (2024–2027) focused on **Data Science and Machine Learning**, with hands-on experience in Python data analysis, predictive modelling, and Flask web development. Data Science Intern at Code Tantra. Seeking internships in **Data Science · AI/ML · Data Analytics · Python Development** in Hyderabad.
 
-| | |
-|---|---|
-| **Education** | B.Tech CSE, Balaji Institute of Technology & Science, Warangal (2024–2027) |
-| **Experience** | Data Science Intern, Code Tantra (2024) |
-| **Focus Areas** | Machine Learning · Data Analysis · Python Backend |
-| **Availability** | Immediate · Full-time / Part-time · Hyderabad |
+<div align="center">
+
+| 🎓 Education | 💼 Experience | 📍 Location | 🚀 Availability |
+|:---:|:---:|:---:|:---:|
+| B.Tech CSE '27<br/>BITS Warangal | Data Science Intern<br/>Code Tantra | Warangal, Telangana | Immediate<br/>Hyderabad |
+
+</div>
 
 ---
 
-## Technical Skills
+## 🛠️ Skills
 
-**Languages & Databases**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<div align="center">
 
-**Data Science & Machine Learning**
-<br/>
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,mysql,git,github,vscode&theme=light&perline=9" alt="tools" />
+
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" />
-
-**Frameworks & Tools**
-<br/>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
 
-**Core Competencies:** Data Cleaning · Exploratory Data Analysis · Feature Selection · Predictive Modelling · Model Evaluation · REST Basics · Cybersecurity Fundamentals
+</div>
+
+<details>
+<summary><b>🔍 Core competencies — click to expand</b></summary>
+<br/>
+
+- **Data:** Cleaning · Exploratory Data Analysis · Visualisation · Feature Selection
+- **ML:** Predictive Modelling · Model Evaluation · Scikit-learn workflows
+- **Development:** Flask backends · Responsive HTML/CSS/JS · Git & GitHub
+- **Also:** Cybersecurity fundamentals · Networking & Zero Trust (Zscaler)
+
+</details>
+
+<details>
+<summary><b>📚 Currently learning — click to expand</b></summary>
+<br/>
+
+- Advanced ML: tuning, feature engineering, model deployment
+- SQL for analytics and interviews
+- DSA in Python for placements
+- DevOps & Cloud fundamentals
+
+</details>
 
 ---
 
-## Featured Projects
+## 📌 Projects
 
-### 🎓 Student Marks Prediction — Machine Learning
-Predictive model estimating student academic performance from structured features. Includes data preprocessing, feature selection, model training, and evaluation.
-<br/>**Tech:** Python · Pandas · NumPy · Scikit-learn
+<div align="center">
 
-### 🤖 SERA — AI Personal Assistant *(In Progress)*
-Web-based AI assistant application with a Flask backend and responsive frontend.
-<br/>**Tech:** Flask · HTML · CSS · JavaScript
+| Project | What it does | Tech |
+|:---|:---|:---|
+| 🎓 **Student Marks Prediction** | ML model predicting student performance from academic features | Python · Pandas · Scikit-learn |
+| 🤖 **SERA AI Assistant** | Personal AI assistant web app *(in progress)* | Flask · HTML · CSS · JavaScript |
+| 📊 **Data Analysis Notebooks** | EDA, cleaning and insight generation on real datasets | Pandas · NumPy · Matplotlib |
 
-### 📊 Data Analysis & EDA Notebooks
-Exploratory analysis projects covering data cleaning, visualisation, and insight generation from real datasets.
-<br/>**Tech:** Pandas · NumPy · Matplotlib · Jupyter
+</div>
 
 ---
 
-## Certifications & Training
+## 🏅 Certifications
 
-- Data Science with Python — Internshala
-- Google AI-ML Virtual Internship
-- Deloitte Cyber Job Simulation
-- Zscaler: Fundamentals of Cybersecurity · Zero Trust Cloud Security · Networking Virtual Internship
-- Microchip dsPIC Workshop
+<div align="center">
 
----
+<img src="https://img.shields.io/badge/Internshala-Data%20Science%20with%20Python-00A5EC?style=flat-square" />
+<img src="https://img.shields.io/badge/Google-AI--ML%20Virtual%20Internship-4285F4?style=flat-square&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Deloitte-Cyber%20Job%20Simulation-86BC25?style=flat-square" />
+<img src="https://img.shields.io/badge/Zscaler-Zero%20Trust%20%26%20Networking-0B4EA2?style=flat-square" />
 
-## GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=saisiddartha21&show_icons=true&theme=default&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saisiddartha21&layout=compact&theme=default&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=saisiddartha21&theme=github-light&hide_border=true" alt="Contribution activity" />
-</p>
+</div>
 
 ---
 
-## Contact
+## 📈 GitHub Stats
 
-- **LinkedIn:** [linkedin.com/in/marripelli-sai-siddartha](https://linkedin.com/in/marripelli-sai-siddartha)
-- **Email:** marripellisaisiddartha34@gmail.com
-- **Location:** Warangal, Telangana · Open to Hyderabad
+<div align="center">
 
-<p align="center"><sub>Open to internship opportunities and professional collaboration.</sub></p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=saisiddartha21&show_icons=true&theme=default&hide_border=true&include_all_commits=true" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saisiddartha21&layout=compact&theme=default&hide_border=true" alt="languages" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=saisiddartha21&theme=default&hide_border=true" alt="streak" />
+
+<br/>
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=saisiddartha21&theme=github-light&hide_border=true&area=true" alt="activity" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Open to internships & collaboration
+
+[LinkedIn](https://linkedin.com/in/marripelli-sai-siddartha) · [Email](mailto:marripellisaisiddartha34@gmail.com) · [Instagram](https://instagram.com/saisiddartha__xv)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,55:123B6D,100:0B1F3A&height=110&section=footer&animation=fadeIn" />
+
+<sub>Thanks for visiting — star a repo if you find it useful ⭐</sub>
+
+</div>
