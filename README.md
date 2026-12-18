@@ -102,8 +102,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=saisiddartha21&show_icons=true&theme=default&hide_border=true&include_all_commits=true" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saisiddartha21&layout=compact&theme=default&hide_border=true" alt="languages" />
+<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saisiddartha21&theme=default" alt="profile summary" />
+
+<br/>
+
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saisiddartha21&theme=default" alt="stats" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saisiddartha21&theme=default" alt="top language" />
 
 <br/>
 
