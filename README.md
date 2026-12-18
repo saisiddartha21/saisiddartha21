@@ -98,6 +98,34 @@
 
 ---
 
+## 💼 Experience & Education
+
+<div align="center">
+
+| Period | Role / Degree | Organisation |
+|:---:|:---|:---|
+| 2024 – 2027 | 🎓 B.Tech, Computer Science & Engineering | Balaji Institute of Technology & Science, Warangal |
+| 2024 | 💼 Data Science Intern | Code Tantra (Virtual) |
+| Ongoing | 🤖 Building SERA AI Assistant | Personal Project |
+
+</div>
+
+## 🎯 Career Focus
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Data%20Science-0E7490?style=for-the-badge" />
+<img src="https://img.shields.io/badge/AI%20%2F%20ML-123B6D?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Analytics-0B1F3A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Python%20Development-1F7A3A?style=for-the-badge" />
+
+</div>
+
+> Currently seeking internship opportunities in **Hyderabad** where I can apply machine learning and data analysis skills to real-world problems, learn from experienced engineers, and contribute from day one.
+
+
+---
+
 <div align="center">
 
 ### 🤝 Open to internships & collaboration
