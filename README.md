@@ -98,27 +98,6 @@
 
 ---
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=saisiddartha21&theme=default" alt="profile summary" />
-
-<br/>
-
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saisiddartha21&theme=default" alt="stats" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=saisiddartha21&theme=default" alt="top language" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=saisiddartha21&theme=default&hide_border=true" alt="streak" />
-
-
-
-</div>
-
----
-
 <div align="center">
 
 ### 🤝 Open to internships & collaboration
