@@ -77,8 +77,8 @@
 
 | Project | What it does | Tech |
 |:---|:---|:---|
-| 🎓 **Student Marks Prediction** | ML model predicting student performance from academic features | Python · Pandas · Scikit-learn |
-| 🤖 **SERA AI Assistant** | Personal AI assistant web app *(in progress)* | Flask · HTML · CSS · JavaScript |
+| 🎓 [**Student Marks Prediction**](https://github.com/saisiddartha21/student-marks-prediction) | ML model predicting student performance from academic features | Python · Pandas · Scikit-learn |
+| 🤖 [**SERA AI Assistant**](https://github.com/saisiddartha21/sera-ai-assistant) | Personal AI assistant web app *(in progress)* | Flask · HTML · CSS · JavaScript |
 | 📊 **Data Analysis Notebooks** | EDA, cleaning and insight generation on real datasets | Pandas · NumPy · Matplotlib |
 
 </div>
